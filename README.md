@@ -421,6 +421,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## Video
 
+- [iArt](https://www.iart.ai/) - Create motion graphics from a text prompt, refine them through conversational edits, and export videos for logo animation, kinetic typography and explainers. Free to start.
 - [Imagera](https://imagera.ai) - Browser studio that runs many AI image and video models side by side, plus voice and music; Character IDs keep a face or product the same across shots.
 - [Loom](https://loom.com) - Seamless screen, mic, and camera recording for Chrome
 - [OpenCreator](https://opencreator.ai) - All-in-one AI workspace for creating product visuals (images and videos) with node-based workflow automation and batch generation.
