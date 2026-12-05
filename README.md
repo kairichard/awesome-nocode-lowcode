@@ -84,6 +84,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## Analytics
 
+- [12happy](https://www.12hpy.com) - Uptime monitoring and public status pages for sites built with no-code and AI tools. Checks run from New York, Amsterdam or Tel Aviv, a failure is confirmed from a second location, and alerts go by email, Slack, Discord, Telegram or push. Free plan: 50 monitors checked every 5 minutes, no card.
 - [Google Analytics](https://analytics.google.com) - Free website analytics.
 - [Nightlamp](https://nightlamp.app) - Managed monitoring and real-engineer diagnostics for no-code and AI-built apps (Bubble, Lovable, Webflow, Softr, Replit): catches broken workflows, failed webhooks and outages, then explains the fix.
 - [PageGuard](https://pageguard.org) - Free website health scanner for SEO, accessibility (WCAG/ADA), performance, and best practices. No signup required.
