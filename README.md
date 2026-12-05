@@ -252,6 +252,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Tadabase](https://tadabase.io) - No Code Database Web App Builder
 - [Teable](https://teable.ai/) - AI spreadsheet for business that lets teams connect data, build custom apps, and automate workflows using natural language.
 - [Trevor](https://www.trevor.io) - Query your live data, without code.
+- [Ulabase](https://ulabase.com) - Managed MongoDB backend set up from a web console: collections, permissions, user sign-up and login, files and semantic search, with REST, GraphQL and MCP APIs. Free plan without a card.
 - [Draxlr](https://www.draxlr.com) - Build Dashboards, Get Alerts.
 - [Dashbase](https://www.dashbase.ai) - Build collaborative KPI dashboards from your SQL database.
 
