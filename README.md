@@ -110,6 +110,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [EasyClaw](https://easyclaw.com) - AI-powered workflow automation platform for ecommerce operations and teams.
 - [FastHook](https://www.fasthook.io/) - Build workflows that connect apps and APIs with webhooks, conditional branches, and step-by-step run history.
 - [Fwrd](https://www.fwrdsms.com) - iPhone app that forwards incoming texts to email, Slack, Teams, Discord, Telegram, WhatsApp or a webhook for n8n, Zapier and Make, through an Apple Shortcuts automation. No account; 15 free forwards a month.
+- [Giky API Catalog Review for n8n](https://github.com/shisan12323/giky-api-n8n-catalog-review) - Import an n8n workflow that compares two saved public Giky API catalog snapshots and reports changed generation prices by operation, resolution and duration. The workflow runs on the supplied snapshots without credentials or generation calls.
 - [Heym](https://heym.run) - AI-native no-code workflow automation platform with a visual canvas, agent nodes, RAG, MCP support, evals, and observability.
 - [IFTTT](https://ifttt.com) - Do more with the services you love.
 - [Iotellect](https://iotellect.com) - Low-code IoT platform for device integration, data collection, and real-time dashboards. Supports MQTT, OPC UA, Modbus, and 50+ industrial protocols.
