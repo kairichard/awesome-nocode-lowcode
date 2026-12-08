@@ -433,6 +433,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 - [iArt](https://www.iart.ai/) - Create motion graphics from a text prompt, refine them through conversational edits, and export videos for logo animation, kinetic typography and explainers. Free to start.
 - [Imagera](https://imagera.ai) - Browser studio that runs many AI image and video models side by side, plus voice and music; Character IDs keep a face or product the same across shots.
+- [Kleo AI](https://kleooai.com) - Chat-based AI studio: describe a video, picture, voiceover or song and it picks the model (Seedance 2.5, Kling 4.0, Wan 3.0, Nano Banana Pro) and shows the exact credit price before generating; also works inside Claude and ChatGPT as a remote MCP server.
 - [Kling AI](https://kling.ai) - Generative AI video and image studio for creating multi-shot videos, product visuals, and motion-controlled clips from text or reference frames in the browser or via its hosted OAuth MCP server.
 - [Loom](https://loom.com) - Seamless screen, mic, and camera recording for Chrome
 - [OpenCreator](https://opencreator.ai) - All-in-one AI workspace for creating product visuals (images and videos) with node-based workflow automation and batch generation.
