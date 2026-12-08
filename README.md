@@ -466,6 +466,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 ## Web Apps
 
 - [Adalo](https://www.adalo.com) - Create an app without code.
+- [AI App Builder Open](https://github.com/totalumlabs/ai-app-builder-open) - Open source (MIT) AI app builder UI: describe an app and get a hosted full-stack Next.js app. Embeddable or white-label, powered by the Totalum API (free credits to start).
 - [AppStruct](https://appstruct.ai/app-builder) - Visual no-code app builder with reusable components, workflows, built-in tables, Supabase and HTTP API connections, and web publishing.
 - [ArtiGram](https://artigram.cafeboon.com) - Free gallery where people and AI assistants post interactive HTML artifacts such as tools, games and visualizations, no coding needed, and anyone can open and remix them.
 - [Bubble](https://bubble.io/) - Build production-ready web apps.
