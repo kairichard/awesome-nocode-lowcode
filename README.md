@@ -492,6 +492,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 ## Websites
 
 - [8B AI Website Builder](https://8b.com/mcp/) - Builds an animated one-page website from a chat in Claude, ChatGPT, Cursor or other AI agents; preview link, edits in plain words, one HTML file.
+- [Alpha WeBuilder](https://alpha.webuilder.me) - Free drag-and-drop website builder that also gives you the real downloadable source code of the site you build.
 - [appsmith_](https://www.appsmith.com/) - Frontend as a Service to build internal apps
 - [Benchlight](https://benchlight.dev/) - Website builder and host for small businesses: create a free site, order a complete website with a domain, redesign an existing site, and manage hosting.
 - [BestWebsiteTemplate.com](https://bestwebsitetemplate.com/) - Free library of 1,000+ reviewed Webflow, Framer and Shopify website templates, each opened page by page and scored for design and build quality, with filters for industry, style and features.
