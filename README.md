@@ -574,6 +574,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 - [Awesome Vibe Coding](https://github.com/taskade/awesome-vibe-coding) - A curated list of 350+ tools, platforms, and resources for vibe coding — building software through natural language prompts.
 - [Benian n8n Automation Catalog](https://benian-technologies.github.io/automation-templates/) - Searchable n8n workflow examples with setup guides and four runnable walkthroughs using fictional data.
+- [Recipe for Agents](https://recipeforagents.com) - Recipes for giving AI agents live web data: which MCP server, n8n workflow, agent skill or HTTP API to use for a job, with copy-ready configs generated from each tool's published schema. Free, no signup.
 
 ## Blog Posts
 
