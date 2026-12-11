@@ -132,6 +132,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Parabola](https://parabola.io) - Drag-and-drop to automate your repetitive tasks.
 - [Phantombuster](https://phantombuster.com) - A marketplace of simple to use no-code APIs
 - [pipedream](https://pipedream.com/) - The integration platform built for developers
+- [PostWharf](https://postwharf.com) - Social media publishing API: one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram from a web app, a REST API, a CLI, a hosted MCP server or an n8n community node, with a delivery receipt for each network. Free plan.
 - [PostWire](https://postwire.io) - Turns one idea into a separate native post for TikTok, Instagram, YouTube, LinkedIn, Bluesky and more, then publishes or schedules it; works from its verified n8n node, a REST API, an MCP server or Claude and ChatGPT. Free plan.
 - [QRdx](https://qrdx.dev) - Make styled QR codes from n8n (community nodes), a REST API, an image URL that needs no API key, or a remote MCP server. Static codes are free without an account; a free account adds 10 dynamic codes with scan analytics.
 - [Revenue Scout](https://revenuescout.ai/connectors) - Finds public social posts that match what a business sells. Review selected leads and send their source links and lead details to Airtable, Google Sheets, Notion, HubSpot, or other connected tools with your own field mapping.
