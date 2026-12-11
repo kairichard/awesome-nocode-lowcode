@@ -157,6 +157,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## Business Apps
 
+- [500Toolbox Invoice Generator](https://www.500toolbox.com/tools/business/invoice) - Free no-code invoice generator with 800 designs. Create and download professional invoices in the browser with no signup.
 - [AppSheet](https://appsheet.com) - The intelligent no-code app development platform.
 - [Betty Blocks](https://BettyBlocks.com) - No-code - Enterprise Application Development Platform
 - [Budibase](https://budibase.com) - Powerful low-code app builder for creating internal tools in minutes.
