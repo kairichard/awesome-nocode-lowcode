@@ -580,6 +580,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 - http://hasura-forest-admin.surge.sh/
 - https://zapier.com/help/create/code-webhooks/use-javascript-code-in-zaps
+- https://honokasoftware-ai.github.io/automation-tools/zapier-vs-make-vs-n8n.html
 
 ---
 
