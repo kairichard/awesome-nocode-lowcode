@@ -481,6 +481,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [IdeaMade](https://ideamade.ai) - Build and publish web apps from natural language, with editable product blueprints, reviewable change plans, live previews, and version history.
 - [InstaMaps](https://get-instamaps.com) - Turn a Google Sheet into a live map, store locator or delivery tracking app.
 - [Kliv](https://kliv.dev) - Describe an app in chat and get a working, hosted web app with a database, sign-in, payments and email built in. Free plan; Pro is $19/month.
+- [Krut AI](https://krut.ai) - Describe a web app in plain English and get a full-stack Next.js app with Google sign-in and a PostgreSQL database, published with HTTPS on a krut.ai address or your own domain. The free plan includes one published app with a custom domain.
 - [Layerwise](https://layerwise.app) - Build full-stack web apps with AI in a desktop workspace, with local previews, a built-in database, authentication, and publishing.
 - [MyVibe](https://myvibe.so/) - Instantly publish AI-generated web apps to permanent URLs in 60 seconds.
 - [Mythex](https://mythex.ai) - Describe a web app in chat and it is built, run with a live preview, given a Postgres database, and published to a public URL; code and terminal stay accessible, and projects export to git.
