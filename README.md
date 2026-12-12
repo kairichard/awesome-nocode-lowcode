@@ -426,6 +426,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## Payments
 
+- [Cripay](https://cripay.app) - Accept USDT, USDC and BTC with a QR Code, Payment Link or Embeddable Checkout, Paid Straight to Your Own Wallet
 - [Fiverr Workspace](https://workspace.fiverr.com) - Invoicing, Proposals & Expense Tracking
 - [Paypal](https://www.paypal.com) - Send Money, Pay Online or Set Up a Merchant Account
 - [Trolley](https://trolley.link) - Get paid with no code
