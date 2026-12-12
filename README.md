@@ -314,6 +314,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Formester](https://formester.com) - Form that blends with your brand theme
 - [Formgong](https://formgong.com) - Form backend for any HTML form, plus review pages and an AI help chat. Free plan with 1,000 submissions, no captcha.
 - [Formms](https://form.ms) - AI form builder for iPhone, Android, and the web.
+- [FormVoxo](https://www.formvoxo.com/) - Hosted backend for existing HTML forms, with email notifications and a submissions dashboard. Free tier: one form and 50 submissions a month.
 - [FreelyForm](https://freelyform.com) - Hosted form backend for HTML forms, static sites and custom apps. No form builder: point any form at an endpoint, get stored submissions, email delivery and per-channel records. Free tier: 80 submissions a month.
 - [Google Forms](https://forms.google.com) - Free forms from Google, that connect directly to Google Sheets.
 - [HeyForm](https://heyform.net) - Create captivating online forms without coding knowledge
