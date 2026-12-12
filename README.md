@@ -303,6 +303,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Stripo](https://stripo.email) - Free email template builder.
 - [Substack](https://substack.com/) - Paid newsletters made simple
 - [Topol](https://topol.io) - Beautiful HTML e-mails easily
+- [ZeroBounce](https://www.zerobounce.net) - Email validation for lists and signup forms. Flags invalid, disposable, catch-all and spam-trap addresses. 100 free checks a month with a business email.
 
 ## Forms
 
