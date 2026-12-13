@@ -215,6 +215,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 - [Genaya](https://www.genaya.com) - CRM, scheduling, estimates, invoices and payments for service businesses, with an AI receptionist that answers calls and texts.
 - [Kartra](https://kartra.com) - Online Business Made Easy
+- [Lead Scorer](https://lead-scorer.com/mcp-server) - B2B CRM and marketing workspace that AI agents can use for market monitoring, LinkedIn content, prospect scoring, and deal tracking via MCP.
 - [Salesflare](https://salesflare.com) - Simple yet powerful CRM for small businesses selling B2B.
 
 ## Data & Scraping
