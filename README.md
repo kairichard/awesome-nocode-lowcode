@@ -110,6 +110,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [BulkPublish](https://www.bulkpublish.com) - Social media API for publishing to 15 platforms with Zapier, n8n, Make.com, and IFTTT integrations. REST API with Python & Node.js SDKs. Free tier available.
 - [CallURL](https://callurl.com) - Create a free AI phone line for any flyer, room, product, assignment, event, form, or workflow. Answers every call and shares by link or QR.
 - [Clay](https://clay.run) - Build tools & workflows to supercharge your team
+- [Cotton](https://www.heycotton.app/for/no-code-builders) - Show Cotton a job once on any website and it does every row, inside Airtable, Notion, Sheets and Slack.
 - [EasyClaw](https://easyclaw.com) - AI-powered workflow automation platform for ecommerce operations and teams.
 - [FastHook](https://www.fasthook.io/) - Build workflows that connect apps and APIs with webhooks, conditional branches, and step-by-step run history.
 - [Fudaut n8n Workflow Check](https://www.fudaut.com/en/n8n-check) - Free 100% client-side, zero-upload browser checker for exported n8n workflow JSON files. Detects removed n8n 3.0 nodes, retiring Q1 2027 OpenAI and Anthropic models, missing retry or error handling, unprotected webhooks and plaintext credentials locally in under 50 ms.
