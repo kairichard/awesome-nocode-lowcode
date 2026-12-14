@@ -298,6 +298,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 - [BEE](https://beefree.io) - Create beautiful emails, fast.
 - [EDMdesigner](https://edmdesigner.com) - Responsive email design made simple.
+- [email-validation.org](https://email-validation.org) - Email verification without code: check a single address in the browser or upload a list before importing it into an email platform. Flags invalid, catch-all and disposable addresses.
 - [EmailTimer.app](https://emailtimer.app) - Live countdown timers, polls and personalised images for any email platform. Free plan.
 - [Mailchimp](https://www.mailchimp.com) - Email marketing & automation
 - [Postcards](https://designmodo.com/postcards) - Create awesome emails with drag & drop simplicity.
