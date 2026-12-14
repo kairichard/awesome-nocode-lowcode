@@ -483,6 +483,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [AppStruct](https://appstruct.ai/app-builder) - Visual no-code app builder with reusable components, workflows, built-in tables, Supabase and HTTP API connections, and web publishing.
 - [ArtiGram](https://artigram.cafeboon.com) - Free gallery where people and AI assistants post interactive HTML artifacts such as tools, games and visualizations, no coding needed, and anyone can open and remix them.
 - [Bubble](https://bubble.io/) - Build production-ready web apps.
+- [CalcShip](https://calcship.com) - Turn an Excel workbook into a web app or embedded calculator. Visitors can change inputs and see results while the formulas stay on the server.
 - [Cloud Canal](https://www.cloudcanal.io) - Static Sites -> Web Apps
 - [Convertigo](https://www.convertigo.com/) - Open-source enterprise low-code platform with AI-assisted development for full-stack web applications, APIs, workflows, and integrations.
 - [Corvid](https://wix.com/corvid) - Build advanced web applications, hassle-free.
