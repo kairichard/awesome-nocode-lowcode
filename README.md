@@ -537,6 +537,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Memberspace](https://www.memberspace.com) - Turn your audience into paying members.
 - [Naratake](https://naratake.com) - Website builder for local businesses — ordering, bookings and a back office on the published site, plus full source-code export.
 - [Netcraft Studio](https://netcraft.studio/en) - AI website builder for small service businesses: describe what you do and get a multi-page site with its pages and copy, edit it visually, and publish on your own domain. A remote MCP server lets Claude or ChatGPT build and edit the sites too. Free plan.
+- [Nettipoika Studio](https://studio.nettipoika.fi/en/) - Builds and hosts small business websites by conversation: describe the site, check a private preview and publish. A remote MCP server (OAuth) lets ChatGPT, Claude or Cursor build and publish too. Hosted in Europe; 60-day free trial.
 - [Newmade](https://newmade.page/) - A Notion-powered website builder with AI-assisted design, content sync, and custom domains.
 - [NoCodeVista](https://nocodevista.com) - Build and launch websites faster with a modern no-code builder focused on simplicity and speed
 - [Playcode](https://playcode.io/ai-website-builder) - AI website and app builder with hosting, visual editing, and custom domains.
