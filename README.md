@@ -403,6 +403,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Rewardful](https://www.getrewardful.com) - Instant Affiliate & Referral Programs for Stripe
 - [Robot Speed](https://www.robot-speed.com) - SEO and AI-visibility platform: free no-signup SEO audits, schema validation and AI crawler checks on the web and through a hosted MCP server, plus content and Search Console tools on paid plans.
 - [Screenzy](https://screenzy.io) - Screenshot beautifier
+- [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform and OpenAPI 3.1 REST API with free first subreddit rule pre-checks, live brand diagnostics, scheduled posting, OP replies, and 48h-30d logged-out visibility verification with automatic refund if removed (from $18 pay-as-you-go, no subscription). Not affiliated with Reddit, Inc.
 - [Ship](https://producthunt.com/ship) - A toolkit to ship awesome products, by Product Hunt ⛵️
 - [SitePatent](https://sitepatent.com) - Launch directory where makers list a newly launched startup, tool or no-code product and get a public profile page. Free listing after review (needs an account and a SitePatent badge on your homepage); optional paid listing from $19.
 - [TinySnap](https://tinysnap.app) - A browser extension to capture screen and beautify screenshots
