@@ -430,6 +430,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Convertigo](https://www.convertigo.com/) - Open-source enterprise low-code platform with AI-assisted development for web, mobile, PWA, and offline-capable applications.
 - [draftbit](https://draftbit.com/) - Create, customize, and launch mobile apps all from your browser. Source code included.
 - [Flangapp AI](https://flangapp.com) - Self-hosted white-label platform for running your own app-building service: your clients turn their websites into native iOS and Android apps by describing what they want to an AI assistant.
+- [Leafling](https://wisonlin.github.io/Leafling/) - Build, run, and refine personal iPhone and iPad apps through chat with no coding. Generated tools run locally inside Leafling and connect to 56 native iOS capabilities (Photos, Speech, Apple Reminders, Calendar, on-device Vision OCR, Face ID, Pedometer) with explicit permission. Free for 3 saved apps; optional $1.99 one-time Pro unlock; bring your own ChatGPT or OpenAI API key.
 - [miniAppMaker](https://miniAppMaker.com) - Make mobile apps using Airtable!
 - [Newly](https://newly.app/) - Build native iOS and Android apps from natural-language prompts.
 - [Thunkable](https://thunkable.com) - The No-Code App Builder
