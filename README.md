@@ -384,6 +384,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## Marketing
 
+- [Adspy (adspy.sh)](https://www.adspy.sh/) - Ask your AI assistant to research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts through MCP, with counts and dates and no spend or ROAS claims. Paid plans from $19 a month, 3-day trial with card.
 - [AltoRank](https://altorank.co) - Open-source SEO content software: checks whether search engines and AI assistants can read your site, researches what your buyers search for, and drafts articles in your site's voice with sources attached. Self-host it free or use the hosted version.
 - [AuditWidget](https://auditwidget.app/?utm_source=github&utm_medium=awesome_list&utm_campaign=awesome_nocode_lowcode) - Embeddable SEO audit widget for marketing sites. Drop a single script tag — visitors run a 12-point analysis and share their email to unlock the full report.
 - [CodeTrendy](https://codetrendy.com) - Hand-screened discovery directory where makers list a newly launched startup, SaaS tool or no-code product and get a public profile page. Free listing after review (needs an account and a CodeTrendy badge on your homepage); optional paid listing from $19.
