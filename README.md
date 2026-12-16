@@ -78,6 +78,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Keybrum](https://keybrum.com) - Automated penetration test for live apps built with Lovable, Bolt, Replit, v0 or Cursor. Attacks the deployed app as a stranger, as a new user, then as a second user, shows each request that worked and writes the fix for the coding agent. Free check with no account, reports from €49.
 
 - [MergeFix](https://mergefix.com) - Audits an AI-built app for SEO, performance, accessibility, and security issues and opens the fixes as a real GitHub pull request. Also has a "Migrate & Own" flow to move an app built on Bolt/Lovable/Replit into a repo you fully own.
+- [No-code app audit](https://github.com/Red-Center-Studio/nocode-migration-audit) - Free, read-only Claude Code skill that audits a Bubble app through Bubble's MCP server and writes a plain-language report and a neutral JSON app spec for migration planning.
 
 - [Saqr](https://usesaqr.com) - Security testing for live apps built with Lovable, Bolt, Cursor, Replit, v0 or Supabase, run only on apps you show are yours. Each finding comes with proof and a fix prompt for your AI tool, and rechecks run from chat. Paid, from $19 a month.
 - [VibeSitter](https://vibesitter.app) - Read-only security scans and monitoring for apps built with Lovable, Bolt, v0, and Supabase. Free surface scan plus plain-English fixes and AI-tool prompts.
