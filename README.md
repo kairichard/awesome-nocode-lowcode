@@ -492,6 +492,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Convertigo](https://www.convertigo.com/) - Open-source enterprise low-code platform with AI-assisted development for full-stack web applications, APIs, workflows, and integrations.
 - [Corvid](https://wix.com/corvid) - Build advanced web applications, hassle-free.
 - [EveryApp](https://everyapp.pro/app-builder) - Describe an app in your own words and it gets built for you, with its own web address, for you and the people you invite. No coding. Free, with a paid Pro plan.
+- [Greta.sh](https://greta.sh) - Describe an app or website in plain English and get a full-stack web app with user accounts, a database and file uploads, deployed with one click to your own domain. Free plan with 5 credits a day; paid plans from $20/month.
 - [IdeaMade](https://ideamade.ai) - Build and publish web apps from natural language, with editable product blueprints, reviewable change plans, live previews, and version history.
 - [InstaMaps](https://get-instamaps.com) - Turn a Google Sheet into a live map, store locator or delivery tracking app.
 - [Kliv](https://kliv.dev) - Describe an app in chat and get a working, hosted web app with a database, sign-in, payments and email built in. Free plan; Pro is $19/month.
