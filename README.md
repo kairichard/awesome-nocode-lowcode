@@ -67,6 +67,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Xenition](https://xenition.com) - One AI workspace with 23 editing surfaces: describe what you want in chat and get full-stack apps, docs, decks, spreadsheets, images, or research, all sharing the same memory and asset library. Free tier with 25,000 credits per month.
 
 ## AI-Assisted Development
+- [a7S Builder](https://builder.a7s.ai) - Open-source (MIT) Cloudflare-native full-stack AI app builder and SaaS starter for coding agents (Codex, Claude Code, Orca, Antigravity): describe a product idea and ship on Workers, D1, and R2 via the official cf CLI, with multi-gateway payments (Stripe, Dodo Payments, Waffo), 8 languages, and optional A7s.ai analytics.
 - [agent-qa](https://github.com/vostride/agent-qa) - Natural-language testing for web, Android and iOS, with advanced memidex memory and self-improvement.
 - [AppWizzy](https://appwizzy.com/) - AI-powered web app builder with a dedicated development VM, Git integration, and support for PHP, Python, and Node.js stacks.
 - [Pineify](https://pineify.app) - No-code visual builder and AI coding agent for creating TradingView indicators, strategies, and screeners in Pine Script v6.
