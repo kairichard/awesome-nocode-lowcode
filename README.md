@@ -191,6 +191,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## Chatbots
 
+- [Ahoyo](https://ahoyo.app/create-bot/) - Build bots for Ahoyo chats and groups without coding. Try a dice roll before signing up, then make a free dice bot and test it privately.
 - [BESSER Bot Framework](https://besser-bot-framework.readthedocs.io/latest/) - Design and implement chatbots in Python 
 - [Botnation](https://botnation.ai/en/) - Create chatbots, landbots, voicebots, callbots on Messenger, Web, Google Home, Phone device.
 - [Botsify](https://botsify.com) - Create your own automated chatbots online.
