@@ -467,6 +467,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 - [Remove Audio](https://remove-audio.com) - Free browser-based tool to remove audio from any video. Powered by WebAssembly + FFmpeg.wasm — no uploads, no signup, no watermarks.
 - [shortshort](https://www.shortshort.io) - Turns one long video (up to 3 hours) into vertical 9:16 shorts of 15-90 seconds: cuts on complete sentences from the transcript, reframes by tracking the face, and times captions word by word. The manual editor and MP4 export work without an account; 60 free credits at sign-up (1 credit = 1 minute of source video), no card.
+- [SpokesX](https://www.spokesx.com) - No-code AI video workspace for generating spokesperson clips and prompt videos with brand profiles, reusable actors, upfront credit quotes, pre-publish review, and MP4 export. Paid plans from $49/month; includes free no-signup browser calculators for 9:16 safe zones, script timing, and production costs.
 ## Visual Programming
 
 - [Ciaren](https://github.com/ciaren-labs/Ciaren) - Open-source visual editor for data and machine learning workflows that exports standalone Python scripts using pandas or Polars.
