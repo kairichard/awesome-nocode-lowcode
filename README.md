@@ -183,6 +183,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Naologic](https://naologic.com) - Productivity apps built by business users and process-driven professionals to simplify and automate complex processes.
 - [Ninox](https://ninoxdb.de) - Create Business Apps for Mac, iPad and iPhone.
 - [Nussknacker](https://nussknacker.io) - A visual tool to define and run real-time decision algorithms.
+- [Qiayan Shopify Order CSV Summary](https://tools.qiayanai.com/tools/shopify-order-csv-summary/) - Turn Shopify line items into one CSV row per order with totals, refunds and unit counts.
 - [Retainer OS — Starter](https://eliteseo6.gumroad.com/l/ewvwy) - Notion template for solo and small SEO agencies to track client deliverables and retainer work in one board.
 - [Triggre](https://www.triggre.com/) - Replace outdated software with custom no-code business applications.
 - [Suriya](https://suriya.ai) - AI-powered app builder for Thai small businesses. Describe your idea, get a working custom app in 5 minutes. No code required. ฿349/month.
