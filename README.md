@@ -367,6 +367,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Retool](https://tryretool.com) - Build custom internal tools in minutes.
 - [Stream Language](https://bitspark.de/slang) - Taking the next step in programming
 - [Outcode](https://outcode.biz/) - Create data apps without code
+- [Turbofy](https://turbofy.com) - AI app builder for business apps such as internal tools and client portals. Describe the app in plain language, or build it from Claude Code, Codex or Cursor through the Turbofy MCP; database, login, workflows and hosting are included. Made by GraphApi.io GmbH in Berlin.
 - [UI Bakery](https://uibakery.io) - Custom web applications at speed 🍩
 - [Oinone](https://github.com/oinone/oinone-pamirs) - AI-native, 100% metadata/model-driven low-code framework where AI and developers share one metadata model. Built for complex enterprise systems, self-hostable. Open source (Java+TS, AGPL-3.0).
 - [Viberglass](https://viberglass.io) - Open-source, self-hosted internal tool builder where coding agents write the apps and Viberglass runs them, with sign-in, backups, previews with a copy of live data, and rollback.
