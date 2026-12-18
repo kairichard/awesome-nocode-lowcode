@@ -125,6 +125,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Make (formerly Integromat](https://www.make.com/) - The glue of the internet.
 - [Lil'bots](https://www.lilbots.io) - AI bot marketplace - build, deploy and share AI powered bots, with built in API access to top-tier AI services.
 - [Linx](https://linx.software) - Low-code Development for IT Pros
+- [Lodol](https://www.lodol.com) - Workflow automation you ask for in Slack, Microsoft Teams, Discord or an AI assistant like Claude: it builds the workflow, shows it to you before it runs, and runs it on a schedule or when something happens in another app. Priced per run, with a free plan.
 - [Microsoft Power Automate](https://flow.microsoft.com) - Previously known as Microsoft Flow, is a SaaS platform by Microsoft for optimizing and automating workflows and business processes.empowering Dynamics 365 line of Products. 
 - [Multi Upload Tool](https://multi-upload-tool.com) - Upload a video once and publish or schedule it to TikTok, YouTube Shorts, Instagram, Facebook, LinkedIn, Pinterest, Bluesky, Threads and X. Works from a dashboard, an n8n community node, a REST API with Python and Node SDKs, or Claude and ChatGPT via MCP. Bulk upload and free plan available.
 - [n8n](https://n8n.io) - Free Self-hostable Automation Tool
