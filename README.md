@@ -532,6 +532,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Basklee](https://basklee.com/en) - Visual storefront builder with a hosted headless commerce API for online stores and multi-vendor marketplaces.
 - [Benchlight](https://benchlight.dev/) - Website builder and host for small businesses: create a free site, order a complete website with a domain, redesign an existing site, and manage hosting.
 - [BestWebsiteTemplate.com](https://bestwebsitetemplate.com/) - Free library of 1,000+ reviewed Webflow, Framer and Shopify website templates, each opened page by page and scored for design and build quality, with filters for industry, style and features.
+- [Bitpont Widget Studio](https://www.bitpont.com/developers/widgets/) - Choose tokens and networks, preview a swap or bridge widget and copy the embed code. Visitors open the selected market on Bitpont to review it.
 - [blasa](https://blasa.shop) - AI website builder that turns a Google Maps listing into a live multilingual website for a local business, using copy from its real customer reviews, with a free plan.
 - [Bloggi](https://bloggi.co) - A simple blogging platform
 - [Bookmark](https://www.bookmark.com) - Create a Website with AI
