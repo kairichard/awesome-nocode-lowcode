@@ -186,6 +186,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Nussknacker](https://nussknacker.io) - A visual tool to define and run real-time decision algorithms.
 - [Qiayan Shopify Order CSV Summary](https://tools.qiayanai.com/tools/shopify-order-csv-summary/) - Turn Shopify line items into one CSV row per order with totals, refunds and unit counts.
 - [Retainer OS — Starter](https://eliteseo6.gumroad.com/l/ewvwy) - Notion template for solo and small SEO agencies to track client deliverables and retainer work in one board.
+- [School ERP](https://github.com/kinverylong-ai/school_erp) - Open-source (MIT) Frappe 15 / ERPNext low-code metadata app for CBSE and PSEB multi-tenant school workflows.
 - [Triggre](https://www.triggre.com/) - Replace outdated software with custom no-code business applications.
 - [Suriya](https://suriya.ai) - AI-powered app builder for Thai small businesses. Describe your idea, get a working custom app in 5 minutes. No code required. ฿349/month.
 - [Plant An App](https://www.plantanapp.com) - The Secret Weapon of Software Development
