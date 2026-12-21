@@ -102,6 +102,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 - [ActionDesk](https://actiondesk.io) - The spreadsheet that lets you gather and control all your data in one place.
 - [Activepieces](https://www.activepieces.com) - A no-code tool to automate your business.
+- [AI Your Work pilot calculator](https://aiyourwork.chat/guides/lead-follow-up-for-service-companies) - Free guide with a calculator for estimating staff time and build payback for quote follow-up. Replay a fictional enquiry to keep one sample lead and an acknowledgement draft awaiting staff approval.
 - [Aident Loadout](https://aident.ai) - Connect your apps once and let AI agents such as Claude Code, Codex, Cursor and ChatGPT use them through one MCP setup, with 400+ expert-built Skills for research, outreach, content and operations. Credentials stay in a vault, every action is logged for audit, and you can start free on pay-as-you-go.
 - [Airtable Backup](https://github.com/viewcourier/airtable-backup) - Open-source Node.js script that backs up an Airtable base: every table to CSV, the schema as JSON, and optionally the attachment files. No dependencies.
 - [Airtable to Google Sheets](https://github.com/viewcourier/airtable-to-google-sheets) - Open-source Google Apps Script that syncs an Airtable table or view into a Google Sheet on a time trigger, with pagination and retry on rate limits.
