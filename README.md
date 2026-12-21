@@ -468,6 +468,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## Video
 
+- [CineShot Studio](https://jungal.live/studio/) - Open-source browser screen recorder and product demo editor for Windows, macOS, and Linux with damped spring auto-zoom, local motion-activity zoom scanning for OBS or MP4 clips, 320-bin audio waveforms, and zero-upload WebCodecs H.264 MP4 export. No signup required.
 - [iArt](https://www.iart.ai/) - Create motion graphics from a text prompt, refine them through conversational edits, and export videos for logo animation, kinetic typography and explainers. Free to start.
 - [Imagera](https://imagera.ai) - Browser studio that runs many AI image and video models side by side, plus voice and music; Character IDs keep a face or product the same across shots.
 - [Kleo AI](https://kleooai.com) - Chat-based AI studio: describe a video, picture, voiceover or song and it picks the model (Seedance 2.5, Kling 4.0, Wan 3.0, Nano Banana Pro) and shows the exact credit price before generating; also works inside Claude and ChatGPT as a remote MCP server.
