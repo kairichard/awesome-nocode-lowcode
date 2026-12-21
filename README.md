@@ -290,6 +290,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [App Store Screenshot Resizer](https://bestlatestapps.com/tools/app-store-screenshot-resizer/) - Free browser tool that resizes one screenshot to every App Store Connect size, from iPhone to the 13-inch iPad and Mac, and downloads them as a ZIP. No sign-up; the site shows ads.
 - [APPLORE](https://applore.app/ai-app-icon-generator) - Make app icons without design skills: AI icon generator, export every iOS/Android size, App Store screenshots.
 - [AppScreen](https://appscreen.pro) - Free browser editor for App Store and Google Play screenshots with device frames, captions and backgrounds, no sign-up.
+- [AppScreenshots](https://appscreenshots.net/) - Browser-based app store screenshot generator for iOS and Android: device mockups, your own text and images, and PNG export at the exact store sizes. Free plan, no card required.
 - [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free native design app built in Rust that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file. Source-available (PolyForm Shield), nothing to buy.
 - [Figma](https://figma.com) - The first interface design tool with real-time collaboration
 - [Kite](https://kite.new) - Design tool your AI agents and your team share: Claude, Cursor or Codex connect through a hosted MCP server and draw editable frames, text and components in the same file your team edits live. Free plan; Pro from $16 per editor a month.
