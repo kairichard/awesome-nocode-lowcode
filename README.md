@@ -508,6 +508,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [AI App Builder Open](https://github.com/totalumlabs/ai-app-builder-open) - Open source (MIT) AI app builder UI: describe an app and get a hosted full-stack Next.js app. Embeddable or white-label, powered by the Totalum API (free credits to start).
 - [AppStruct](https://appstruct.ai/app-builder) - Visual no-code app builder with reusable components, workflows, built-in tables, Supabase and HTTP API connections, and web publishing.
 - [ArtiGram](https://artigram.cafeboon.com) - Free gallery where people and AI assistants post interactive HTML artifacts such as tools, games and visualizations, no coding needed, and anyone can open and remix them.
+- [Blink](https://blink.new) - AI app builder that turns prompts into full-stack web apps and native iOS/Android apps, with built-in database, auth, storage and hosting. Free plan; paid plans from $25/month.
 - [Bubble](https://bubble.io/) - Build production-ready web apps.
 - [Cloud Canal](https://www.cloudcanal.io) - Static Sites -> Web Apps
 - [Convertigo](https://www.convertigo.com/) - Open-source enterprise low-code platform with AI-assisted development for full-stack web applications, APIs, workflows, and integrations.
