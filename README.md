@@ -130,6 +130,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Microsoft Power Automate](https://flow.microsoft.com) - Previously known as Microsoft Flow, is a SaaS platform by Microsoft for optimizing and automating workflows and business processes.empowering Dynamics 365 line of Products. 
 - [Multi Upload Tool](https://multi-upload-tool.com) - Upload a video once and publish or schedule it to TikTok, YouTube Shorts, Instagram, Facebook, LinkedIn, Pinterest, Bluesky, Threads and X. Works from a dashboard, an n8n community node, a REST API with Python and Node SDKs, or Claude and ChatGPT via MCP. Bulk upload and free plan available.
 - [n8n](https://n8n.io) - Free Self-hostable Automation Tool
+- [n8nLens](https://n8nlens.qthink.ai) - Compares n8n workflow exports and redacts API keys in the browser before sharing.
 - [Rierino](https://rierino.com) - Developer-first low-code platform for building and orchestrating enterprise backend applications, microservices, and APIs with visual flow design and embedded AI. Free self-hosted Community Edition available.
 - [Nanonets Airtable Models](https://nanonets.com/airtable/) - Build a no-code AI image organizer with Airtable
 - [Nyria](https://nyria.io) - Turn TradingView, Discord, Telegram or webhook alerts into broker orders, no code needed. A test alert shows the exact contract, price and side before you go live. Stocks, options and crypto. Paper trading is free; live trading from $15 a month.
