@@ -257,6 +257,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Website Contact Extractor](https://apify.com/hirewebscraper/website-contact-extractor) - Apify Actor that finds emails, phones and social links on company websites.
 - [Website Email Extractor](https://apify.com/tidytools/website-contact-extractor) - Collect emails, phone numbers and social links from company websites or Google Maps results without code. Pay per use ($2 per 1,000 sites); sites with nothing found are free.
 - [WeTransform](https://www.wetransform.com) - Embeddable AI file importer for B2B SaaS. Customers upload CSV, Excel, PDF, XML or JSON, the AI maps columns and validates, your system receives clean data through an API.
+- [XFeedAPI](https://xfeedapi.com/docs/n8n-dify-twitter-api-migration) - Search public X posts or read an account timeline in n8n. Send new keyword matches to Slack with the community node, or use the HTTP Request node in an existing workflow. Free trial, then pay per use.
 
 
 ## Database
