@@ -434,6 +434,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Robot Speed](https://www.robot-speed.com) - SEO and AI-visibility platform: free no-signup SEO audits, schema validation and AI crawler checks on the web and through a hosted MCP server, plus content and Search Console tools on paid plans.
 - [Screenzy](https://screenzy.io) - Screenshot beautifier
 - [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform and OpenAPI 3.1 REST API with free first subreddit rule pre-checks, live brand diagnostics, scheduled posting, OP replies, and 48h-30d logged-out visibility verification with automatic refund if removed (from $18 pay-as-you-go, no subscription). Not affiliated with Reddit, Inc.
+- [Seonix](https://seonix.ai) - SEO autopilot for a site you already have: audits its pages, researches topics, writes articles and publishes them on a schedule to WordPress, Shopify, Webflow, Wix, Ghost or a custom site. Checks weekly whether ChatGPT and Gemini name the brand. Free plan with a site audit and one article; paid plans from $49 a month.
 - [Ship](https://producthunt.com/ship) - A toolkit to ship awesome products, by Product Hunt ⛵️
 - [SitePatent](https://sitepatent.com) - Launch directory where makers list a newly launched startup, tool or no-code product and get a public profile page. Free listing after review (needs an account and a SitePatent badge on your homepage); optional paid listing from $19.
 - [TinySnap](https://tinysnap.app) - A browser extension to capture screen and beautify screenshots
