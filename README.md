@@ -66,6 +66,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [VibeKit.bot](https://vibekit.bot) - Describe an app in chat and a persistent AI agent builds it, hosts it at its own domain, and keeps improving it with every message. Works from the iOS app or web; bring-your-own-key or free tier.
 - [Vibes DIY](https://vibes.diy/) - AI app builder: describe an app in plain English and get a live, shareable web app you can remix and collaborate on.
 - [Vibld](https://vibld.com) - Open-source AI app builder: describe an app in plain English and get a React, TypeScript and Vite repo you can self-host or publish to GitHub, Cloudflare or Docker.
+- [Wishbar](https://wishbar.app/) - Build Mac widgets for the menu bar: describe what you want and your own ChatGPT or Claude builds it, no coding needed.
 - [Xenition](https://xenition.com) - One AI workspace with 23 editing surfaces: describe what you want in chat and get full-stack apps, docs, decks, spreadsheets, images, or research, all sharing the same memory and asset library. Free tier with 25,000 credits per month.
 
 ## AI-Assisted Development
