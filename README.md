@@ -280,6 +280,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [PostGraphile](https://www.graphile.org/) - Extensible high-performance automatic GraphQL API for PostgreSQL
 - [ResponseVault](https://ResponseVault.com) - Use a grid-based form builder in your custom app.
 - [Rowflare](https://rowflare.com) - Open source Airtable alternative with views, formulas, automations and an MCP server; self-hosts on your own Cloudflare account.
+- [Sajel](https://sajel.om) - No-code work platform with boards, records, views, forms, apps and automations, in English and Arabic. Includes an MCP server for AI clients. Free during open beta.
 - [Tachybase](https://github.com/tachybase/tachybase) - Free & Open Source Airtable Alternative  - turns any SQL databases into web app.
 - [Tadabase](https://tadabase.io) - No Code Database Web App Builder
 - [Teable](https://teable.ai/) - AI spreadsheet for business that lets teams connect data, build custom apps, and automate workflows using natural language.
