@@ -293,6 +293,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [APPLORE](https://applore.app/ai-app-icon-generator) - Make app icons without design skills: AI icon generator, export every iOS/Android size, App Store screenshots.
 - [AppScreen](https://appscreen.pro) - Free browser editor for App Store and Google Play screenshots with device frames, captions and backgrounds, no sign-up.
 - [AppScreenshots](https://appscreenshots.net/) - Browser-based app store screenshot generator for iOS and Android: device mockups, your own text and images, and PNG export at the exact store sizes. Free plan, no card required.
+- [cv.cm Background Remover](https://cv.cm/en/remove-background/) - Free browser tool that cuts people, products and pets out of photos and saves a transparent PNG or WebP, or a new color or blurred background. Handles several photos at once; the AI model runs on your device, so nothing is uploaded. No account or watermark.
 - [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free native design app built in Rust that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file. Source-available (PolyForm Shield), nothing to buy.
 - [Figma](https://figma.com) - The first interface design tool with real-time collaboration
 - [IAP Screenshot Check](https://iapscreenshot.com/) - Free browser-based checker for App Store in-app purchase review screenshots. Checks dimensions, image format, and transparency locally without an account.
