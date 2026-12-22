@@ -436,6 +436,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [MimikFlow](https://mimikflow.com) - AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings. No code needed: approve replies before they go out, sync with HubSpot, Pipedrive or Folk. 14-day free trial.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, Google Ads, and Meta Ads. Connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 - [Poptin](https://www.poptin.com/) - No-code platform for signup popups and forms, audience segmentation, email campaigns, and automations.
+- [Postify](https://usepostify.com) - Social media scheduler that publishes one post to 10 networks, including Instagram, TikTok, LinkedIn and YouTube, with a REST API, an MCP server and an n8n node. Free plan available.
 - [Rewardful](https://www.getrewardful.com) - Instant Affiliate & Referral Programs for Stripe
 - [Robot Speed](https://www.robot-speed.com) - SEO and AI-visibility platform: free no-signup SEO audits, schema validation and AI crawler checks on the web and through a hosted MCP server, plus content and Search Console tools on paid plans.
 - [Screenzy](https://screenzy.io) - Screenshot beautifier
