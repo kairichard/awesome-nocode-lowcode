@@ -542,6 +542,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 ## Websites
 
 - [8B AI Website Builder](https://8b.com/mcp/) - Builds an animated one-page website from a chat in Claude, ChatGPT, Cursor or other AI agents; preview link, edits in plain words, one HTML file.
+- [AEVION DevHub](https://aevion.app/devhub) - AI website builder in the browser: describe a page and get HTML, CSS and JavaScript with a live preview, publish it to a `*.pages.dev` address or download a ZIP. No sign-up to start.
 - [Alpha WeBuilder](https://alpha.webuilder.me) - Free drag-and-drop website builder that also gives you the real downloadable source code of the site you build.
 - [appsmith_](https://www.appsmith.com/) - Frontend as a Service to build internal apps
 - [Basklee](https://basklee.com/en) - Visual storefront builder with a hosted headless commerce API for online stores and multi-vendor marketplaces.
