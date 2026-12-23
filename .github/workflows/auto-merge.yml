@@ -52,3 +52,14 @@ jobs:
           else
             python3 .github/scripts/auto_merge.py --merge
           fi
+      # Runs after the merge step, so the review labels are up to date.
+      - name: Close PRs held too long
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+        run: |
+          if [ "$DRY_RUN" = true ]; then
+            python3 .github/scripts/close_held.py
+          else
+            python3 .github/scripts/close_held.py --close
+          fi

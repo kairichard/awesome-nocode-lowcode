@@ -40,10 +40,14 @@ checked again before merging. GitHub branch rules still apply.
 
 Every evaluated PR receives an **Auto-merge eligibility** check with the outcome.
 Failures receive `needs-human-review`; a later passing run clears it. Failures
-never close a PR or modify its submitted content. Workflow/API failures stop the
+never modify a PR's submitted content. Workflow/API failures stop the
 affected merge and fail the workflow run. The Actions run summary records outcomes.
 
-Add `do-not-merge` to hold a PR. To stop all automatic merging, disable
+The same workflow closes a PR that has had `needs-human-review` for 14 days, with
+a comment that quotes the last check result. A PR that passes and then fails again
+starts a new 14-day period.
+
+Add `do-not-merge` to hold a PR; it is then neither merged nor closed. To stop all automatic merging, disable
 **Auto-merge list entries** in Actions. To retry now, run that workflow manually.
 Select its `dry_run` input to inspect the backlog without writing or merging.
 
@@ -53,6 +57,7 @@ For a local read-only check (Git, Python 3.9+, curl and authenticated `gh` requi
 python3 -m unittest discover -s .github/scripts -v
 python3 .github/scripts/auto_merge.py
 python3 .github/scripts/auto_merge.py --pr 170
+python3 .github/scripts/close_held.py
 ```
 
 The write mode is restricted to GitHub Actions. Disabling this workflow does not
