@@ -261,6 +261,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Legistar Meetings Scraper (Public Records)](https://apify.com/publicrecords/legistar-meetings-scraper) - City council meetings, agenda items and documents for any city on Legistar. No-code on Apify or MCP. Pay-per-use.
 - [Lever Jobs Scraper (Public Records)](https://apify.com/publicrecords/lever-jobs-scraper) - New job postings from any Lever board since a date or window. No-code on Apify or MCP. Pay-per-use.
 - [SAM.gov + Grants.gov Feed (Public Records)](https://apify.com/publicrecords/govcon-opportunity-feed) - New US federal contract and grant notices from SAM.gov and Grants.gov in one feed. No-code on Apify or MCP. Pay-per-use.
+- [Skool Community Scraper](https://apify.com/publicrecords/skool-community-growth-tracker) - Search Skool communities: members, price, rating, estimated revenue, daily growth (Apify Actor, API + MCP).
 - [SmartRecruiters Jobs Scraper (Public Records)](https://apify.com/publicrecords/smartrecruiters-jobs-scraper) - New job postings from any SmartRecruiters careers site since a date or window. No-code on Apify or MCP. Pay-per-use.
 - [SmartXML](https://redata.dev/smartxml/) - An application for parsing XML of any complexity with support SQLite and PostgreSQL
 - [flatfile](https://flatfile.io/) - The elegant import button for your web app
