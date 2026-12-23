@@ -73,6 +73,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [a7S Builder](https://builder.a7s.ai) - Open-source (MIT) Cloudflare-native full-stack AI app builder and SaaS starter for coding agents (Codex, Claude Code, Orca, Antigravity): describe a product idea and ship on Workers, D1, and R2 via the official cf CLI, with multi-gateway payments (Stripe, Dodo Payments, Waffo), 8 languages, and optional A7s.ai analytics.
 - [agent-qa](https://github.com/vostride/agent-qa) - Natural-language testing for web, Android and iOS, with advanced memidex memory and self-improvement.
 - [AppWizzy](https://appwizzy.com/) - AI-powered web app builder with a dedicated development VM, Git integration, and support for PHP, Python, and Node.js stacks.
+- [Mova UI](https://mova-ui.com) - Open-source (MIT) library of 220+ interactive React motion components, View Transitions, and a coding-agent skill with an offline CLI.
 - [Pineify](https://pineify.app) - No-code visual builder and AI coding agent for creating TradingView indicators, strategies, and screeners in Pine Script v6.
 - [PrototypeVerdict tools](https://prototypeverdict.com/tools/) - Free cost calculator, pricing tracker and usage dataset for Lovable, Base44, Bolt.new and Softr, built from identical test apps. No sign-up.
 
@@ -295,6 +296,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [APPLORE](https://applore.app/ai-app-icon-generator) - Make app icons without design skills: AI icon generator, export every iOS/Android size, App Store screenshots.
 - [AppScreen](https://appscreen.pro) - Free browser editor for App Store and Google Play screenshots with device frames, captions and backgrounds, no sign-up.
 - [AppScreenshots](https://appscreenshots.net/) - Browser-based app store screenshot generator for iOS and Android: device mockups, your own text and images, and PNG export at the exact store sizes. Free plan, no card required.
+- [Can](https://can.zeeland.studio) - Local-first infinite canvas for visual notes, images, PDFs, mind maps, and flowcharts on Web and macOS with a built-in MCP server and React SDK.
 - [cv.cm Background Remover](https://cv.cm/en/remove-background/) - Free browser tool that cuts people, products and pets out of photos and saves a transparent PNG or WebP, or a new color or blurred background. Handles several photos at once; the AI model runs on your device, so nothing is uploaded. No account or watermark.
 - [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free native design app built in Rust that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file. Source-available (PolyForm Shield), nothing to buy.
 - [Figma](https://figma.com) - The first interface design tool with real-time collaboration
