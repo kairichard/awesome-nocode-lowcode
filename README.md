@@ -355,6 +355,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [FreelyForm](https://freelyform.com) - Hosted form backend for HTML forms, static sites and custom apps. No form builder: point any form at an endpoint, get stored submissions, email delivery and per-channel records. Free tier: 80 submissions a month.
 - [Google Forms](https://forms.google.com) - Free forms from Google, that connect directly to Google Sheets.
 - [HeyForm](https://heyform.net) - Create captivating online forms without coding knowledge
+- [InboxForms](https://inboxforms.com) - Form backend for static and AI-built websites: point a form's action at your InboxForms address, and each message is emailed to you and kept in a dashboard, with no server code. Free plan with 300 submissions a month
 - [InteractiveCalculator](https://www.interactivecalculator.com) - Make calculators with no code and add them on your site
 - [Involve.Me](https://www.involve.me) - Build customizable widgets like quizzes, forms & calculators
 - [Jotform](https://jotform.com) - Online Form Builder & Form Creator.
