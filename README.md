@@ -87,6 +87,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [No-code app audit](https://github.com/Red-Center-Studio/nocode-migration-audit) - Free, read-only Claude Code skill that audits a Bubble app through Bubble's MCP server and writes a plain-language report and a neutral JSON app spec for migration planning.
 
 - [Saqr](https://usesaqr.com) - Security testing for live apps built with Lovable, Bolt, Cursor, Replit, v0 or Supabase, run only on apps you show are yours. Each finding comes with proof and a fix prompt for your AI tool, and rechecks run from chat. Paid, from $19 a month.
+- [Site Access Check](https://siteaccesscheck.com) - Free WCAG 2.2 accessibility scan of any live page, including apps built with Lovable, Bolt or v0, run with axe-core in a real headless browser. Shows violations by severity without an account, with EAA and ADA context. Paid full report or weekly monitoring.
 - [VibeSitter](https://vibesitter.app) - Read-only security scans and monitoring for apps built with Lovable, Bolt, v0, and Supabase. Free surface scan plus plain-English fixes and AI-tool prompts.
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding agents, repeatable workflows, and receipt-backed repository changes. For developers who want a quick agent loop and for operators who need typed task, validation, merge, and release-readiness boundaries.
 
