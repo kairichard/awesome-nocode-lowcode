@@ -475,6 +475,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Seonix](https://seonix.ai) - SEO autopilot for a site you already have: audits its pages, researches topics, writes articles and publishes them on a schedule to WordPress, Shopify, Webflow, Wix, Ghost or a custom site. Checks weekly whether ChatGPT and Gemini name the brand. Free plan with a site audit and one article; paid plans from $49 a month.
 - [Ship](https://producthunt.com/ship) - A toolkit to ship awesome products, by Product Hunt ⛵️
 - [SitePatent](https://sitepatent.com) - Launch directory where makers list a newly launched startup, tool or no-code product and get a public profile page. Free listing after review (needs an account and a SitePatent badge on your homepage); optional paid listing from $19.
+- [Sprites](https://www.sprites.ai) - AI ads agent that makes your image and video ads and runs them on Meta, Google, LinkedIn, TikTok and Reddit.
 - [TinySnap](https://tinysnap.app) - A browser extension to capture screen and beautify screenshots
 - [TinyTools](https://tinytools-smoky.vercel.app/) - Free single-purpose marketing utilities (no signup, browser-based): OG image generator, SEO meta tag generator, AI robots.txt generator, AI content disclosure generator (EU AI Act compliant), favicon generator, color palette generator, and a domain name generator. Open source.
 - [Autoposting](https://autoposting.ai) - AI social media manager that writes, clips, and schedules posts to X, LinkedIn, Instagram, Threads and YouTube
