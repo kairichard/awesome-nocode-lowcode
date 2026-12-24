@@ -346,6 +346,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Gumroad](https://gumroad.com) - Sell anything directly to anyone.
 - [Listvane](https://listvane.com/?ref=awesome-nocode-lowcode) - Website checker for online stores: scans a store's public pages for the problems behind Google Merchant Center suspensions and re-scans weekly. Paid, report from $39.
 - [Monto](https://monto.io) - Product Reviews for Webflow (and Foxy).
+- [Plandalf](https://plandalf.com) - Add a branded checkout to a website you already have, with order bumps, upsells and payment plans, paid into your own Stripe account.
 - [Pocketsflow](https://www.pocketsflow.com) - Sell digital products, subscriptions, software licenses and memberships, with global sales tax handled and payouts in 160+ countries.
 - [Podia](https://podia.com) - Easily sell memberships, online courses & digital downloads.
 - [ShopSavvy](https://shopsavvy.com) - Price comparison across thousands of retailers with price alerts and deal discovery.
