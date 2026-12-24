@@ -439,6 +439,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Unbounce](https://unbounce.com) - Landing Pages - More Powerful Customization‎
 - [Destack](https://github.com/liveduo/destack) - Visual page builder for developers
 - [FlyonUI MCP](https://flyonui.com/mcp) - Integrate FlyonUI MCP - Tailwind AI Builder directly into your IDE and craft stunning Tailwind CSS Components, Blocks and Pages inspired by FlyonUI.
+- [WebEdiThor](https://webedithor.m3nt41.com/en/) - Free, open-source visual builder for animated landing pages. Edit in your browser, preview animations, and export a standalone HTML file. No signup required.
 
 ## Machine Learning
 
