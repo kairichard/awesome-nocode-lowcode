@@ -370,6 +370,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Stripo](https://stripo.email) - Free email template builder.
 - [Substack](https://substack.com/) - Paid newsletters made simple
 - [Topol](https://topol.io) - Beautiful HTML e-mails easily
+- [ValidEmail](https://validemail.net) - Email verification without code: check a single address in the browser without signing up, or upload a CSV and download it with a result for each address. 10 free credits, then one-time packs from $2.90 per 1,000 that never expire.
 - [ZeroBounce](https://www.zerobounce.net) - Email validation for lists and signup forms. Flags invalid, disposable, catch-all and spam-trap addresses. 100 free checks a month with a business email.
 
 ## Forms
