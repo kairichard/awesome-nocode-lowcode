@@ -150,7 +150,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Orion](https://github.com/GoPlasmatic/Orion) - Self-hostable declarative services runtime with a no-code console; build and operate REST/Kafka services as JSON workflows on a single binary.
 - [Parabola](https://parabola.io) - Drag-and-drop to automate your repetitive tasks.
 - [Phantombuster](https://phantombuster.com) - A marketplace of simple to use no-code APIs
-- [pipedream](https://pipedream.com/) - The integration platform built for developers
+- [pipedream](https://pipedream.com/) - Connect API, MCP servers and API proxy for adding integrations to your product. Its Workflows builder closed in December 2026; exports stay available until April 30, 2027.
 - [PostWharf](https://postwharf.com) - Social media publishing API: one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram from a web app, a REST API, a CLI, a hosted MCP server or an n8n community node, with a delivery receipt for each network. Free plan.
 - [PostWire](https://postwire.io) - Turns one idea into a separate native post for TikTok, Instagram, YouTube, LinkedIn, Bluesky and more, then publishes or schedules it; works from its verified n8n node, a REST API, an MCP server or Claude and ChatGPT. Free plan.
 - [Publora](https://publora.com) - Schedule and publish social media posts to LinkedIn, X, Instagram, TikTok, YouTube, Threads, Bluesky, Facebook, Mastodon and Telegram from a web app, a REST API, a hosted MCP server, or Zapier, Make and n8n.
@@ -166,6 +166,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Upload-Post](https://www.upload-post.com) - Social media publishing API for posting and scheduling to TikTok, Instagram, YouTube, LinkedIn, X and more, with Zapier, Make and n8n integrations and an MCP server. Free plan available.
 - [Formstack](https://www.webmerge.me/) - Document automation software
 - [Wix-to-Notion Setup Studio](https://dylan-workflows.impactlayer.workers.dev/setup-studio/studio/) - Free MIT-licensed browser editor for mapping Wix enquiry fields to a Notion connector configuration. Exports JSON locally without credentials or API calls. Includes a Python reference connector requiring separate deployment; live Wix/Notion delivery is unverified.
+- [Workflow Keeper](https://traqxsoftware.com/pipedream-workflows-shutdown) - Free browser checker by TRAQX Software for Pipedream Workflows exports: lists the logins, secrets and parts to rebuild for each workflow, and converts one workflow to Node. The export isn't uploaded. Not connected with Pipedream.
 - [Zapier](https://zapier.com) - Automate tasks by integrating your favorite apps.
 - [Diagram](https://www.ondiagram.com) - Nocode backend API builder with MongoDB and Firestore.
 - [Outfunnel](https://outfunnel.com) - Connect your sales and marketing data, deeply and easily.
