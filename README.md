@@ -683,6 +683,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Ace Data Cloud studio setup guide](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide) - Chinese walkthrough for configuring a branded image workspace without code, testing a customer trial and reconciling an example order.
 - [Awesome Vibe Coding](https://github.com/taskade/awesome-vibe-coding) - A curated list of 350+ tools, platforms, and resources for vibe coding — building software through natural language prompts.
 - [Benian n8n Automation Catalog](https://benian-technologies.github.io/automation-templates/) - Searchable n8n workflow examples with setup guides and four runnable walkthroughs using fictional data.
+- [Makelot](https://www.makelot.com/) - Unofficial Chinese-language tutorials for Make (make.com): getting started, free-plan limits, connecting Chinese apps such as Feishu, WeCom and DingTalk, common errors, and a Make vs n8n vs Zapier comparison.
 - [No-Code AI Agent Builders Compared](https://aiagentsearch.ai/no-code-ai-agent-builders.html) - Vendor-neutral comparison of seven no-code agent builders on open source, self-hosting, MCP, approval steps, billing unit and audit logs, sourced from each product's docs. No rankings or affiliate links.
 - [Recipe for Agents](https://recipeforagents.com) - Recipes for giving AI agents live web data: which MCP server, n8n workflow, agent skill or HTTP API to use for a job, with copy-ready configs generated from each tool's published schema. Free, no signup.
 
