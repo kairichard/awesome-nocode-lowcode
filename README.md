@@ -461,6 +461,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Creator Lane](https://creatorlanehq.com) - All-in-one creator toolkit with link-in-bio storefront, digital product checkout, payouts, and Instagram comment-to-DM automation in one app.
 - [Fomo](https://fomo.com) - Social Proof Marketing Platform
 - [FORTVISION](https://fortvision.com/) - Create interactive experiences that lead to higher conversions.
+- [Geordy](https://geordy.ai) - Keeps a clean, current copy of every page on your site for AI tools, lets AI assistants look up a verified site, and shows which AI crawlers fetch the copies and which AI answers link to you. Works on any platform, with a free WordPress plugin. Free plan for one site with up to 5 pages.
 - [GetAppNiche](https://getappniche.com/) - iOS App Store market intelligence for revenue estimates, ASO keywords, competitor ads, reviews, and niche research.
 - [HeyReagent](https://heyreagent.com) - AI agent that runs your LinkedIn: it answers the inbox in your voice, follows up, and finds who to talk to. Includes a hosted MCP server for your own LinkedIn account: read your inbox, send messages and invitations, search people, and work with posts. Free plan available. Not affiliated with LinkedIn.
 - [Hotjar](https://hotjar.com) - See how your visitors are really using your site.
