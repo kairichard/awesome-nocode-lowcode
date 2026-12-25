@@ -584,6 +584,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Layerwise](https://layerwise.app) - Build full-stack web apps with AI in a desktop workspace, with local previews, a built-in database, authentication, and publishing.
 - [MyVibe](https://myvibe.so/) - Instantly publish AI-generated web apps to permanent URLs in 60 seconds.
 - [Mythex](https://mythex.ai) - Describe a web app in chat and it is built, run with a live preview, given a Postgres database, and published to a public URL; code and terminal stay accessible, and projects export to git.
+- [OmniBuild Better](https://omnibuildbetter.com/) - Describe a web app, make changes in chat, and download the editable React source. The free plan includes a live preview and source ZIP export.
 - [OnOut](https://tools.onout.org/) - Build Blockchain DApps on your own domain in one-click.
 - [PHPRunner](https://xlinesoft.com/phprunner/index.htm) - Commercial low-code builder for web applications using existing databases, with forms, reports, permissions, and deployment to your own web server.
 - [SpreadsheetWeb](https://www.spreadsheetweb.com) - A NoCode platform for Excel users
