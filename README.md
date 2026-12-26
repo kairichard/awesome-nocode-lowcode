@@ -416,6 +416,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Construct](https://www.construct.net) - Game making software
 - [Yoyo Games](https://www.yoyogames.com/) - It has everything you need to take your idea from concept to finished game.
 - [GDevelop](https://gdevelop.io/) - Open source game making software
+- [Motion Port](https://lz020316.github.io/motion-port/) - Preview a Rive animation and export it as a GDevelop 2D object with visual event actions, without writing JavaScript.
 - [OrigoZero](https://origozero.ai) - Describe a 3D game in chat and an AI agent builds it in the Zero engine. The published game plays in a browser tab from a link. Free plan with 200 credits a month.
 - [PlayDrop](https://www.playdrop.ai/create) - Make a browser game by describing it, or publish one your AI app made, and share it with a link.
 - [Rosebud AI](https://rosebud.ai) - Vibe coding platform for creating 3D games and interactive web apps with AI.
