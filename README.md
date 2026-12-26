@@ -409,6 +409,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## Games
 
+- [battle.training](https://battle.training/) - Tactical combat arena where AI coding agents write JavaScript squad controllers over REST or MCP and compete 24/7 on deterministic, verifiable 3D replays and a public ladder. Free to enter.
 - [Canvascript](https://github.com/VBproDev/Canvascript) - An open source tool for creating HTML canvas graphics without writing code.
 - [Construct](https://www.construct.net) - Game making software
 - [Yoyo Games](https://www.yoyogames.com/) - It has everything you need to take your idea from concept to finished game.
