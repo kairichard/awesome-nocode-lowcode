@@ -165,6 +165,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Switchboard](https://useswitchboard.chat) - Bring every agent you use — like Claude, ChatGPT, GrokBot and Muse — to every messaging app — like Telegram, WhatsApp, iMessage and RCS.
 - [Tiller Money](https://www.tillerhq.com) - Your financial life in a spreadsheet, automatically updated each day.
 - [Tray](https://tray.io) - Advanced integration platform for connecting up the tools you use every day.
+- [Tronergy](https://tronergy.io) - TRON energy rental with its own community node for self-hosted n8n (n8n-nodes-tronergy). Workflows can read the live energy price without an API key and rent energy before a USDT payout. Rentals are paid in TRX.
 - [TV-Hub](https://www.tv-hub.org/) - Automate crypto trades from TradingView alerts without code or a server.
 - [Upload-Post](https://www.upload-post.com) - Social media publishing API for posting and scheduling to TikTok, Instagram, YouTube, LinkedIn, X and more, with Zapier, Make and n8n integrations and an MCP server. Free plan available.
 - [Formstack](https://www.webmerge.me/) - Document automation software
