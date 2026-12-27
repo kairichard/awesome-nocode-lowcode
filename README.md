@@ -160,6 +160,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [QRdx](https://qrdx.dev) - Make styled QR codes from n8n (community nodes), a REST API, an image URL that needs no API key, or a remote MCP server. Static codes are free without an account; a free account adds 10 dynamic codes with scan analytics.
 - [Revenue Scout](https://revenuescout.ai/connectors) - Finds public social posts that match what a business sells. Review selected leads and send their source links and lead details to Airtable, Google Sheets, Notion, HubSpot, or other connected tools with your own field mapping.
 - [Seqtrix](https://seqtrix.com) - Desktop no-code automation for Windows: drag steps onto a canvas and fire them from a hotkey, a schedule or a trigger, with AES-256 file encryption as a step. Free plan.
+- [Shipflows](https://shipflows.app) - Directory of copyable AI agent workflows for n8n, Make, Claude Code and other tools, covering operations, e-commerce and solo-founder work. Free to read, with optional paid template packs.
 - [Simple scraper](https://simplescraper.io) - The web is your API
 - [Autocode](https://autocode.com/) -  Turn ideas into software with AI
 - [Switchboard](https://useswitchboard.chat) - Bring every agent you use — like Claude, ChatGPT, GrokBot and Muse — to every messaging app — like Telegram, WhatsApp, iMessage and RCS.
