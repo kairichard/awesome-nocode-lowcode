@@ -98,7 +98,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## Analytics
 
-- [12happy](https://www.12hpy.com) - Uptime monitoring and public status pages for sites built with no-code and AI tools. Checks run from New York, Amsterdam or Tel Aviv, a failure is confirmed from a second location, and alerts go by email, Slack, Discord, Telegram or push. Free plan: 50 monitors checked every 5 minutes, no card.
+- [12happy](https://www.12hpy.com) - Uptime monitoring and public status pages for sites built with no-code and AI tools. Checks run from New York, Amsterdam or Tel Aviv, by default a failure is confirmed from a second location, and alerts go by email, Slack, Discord, Telegram or push. Free plan: 50 monitors checked every 5 minutes, no card.
 - [DataLumio](https://datalumio.co/) - Upload a spreadsheet or interview transcripts and ask in plain English for statistics, charts, coded themes and a written report. Free tier with 7 credits.
 - [Google Analytics](https://analytics.google.com) - Free website analytics.
 - [Lomen](https://lomenanalytics.com) - Website analytics without cookies: visitors, pages, traffic sources and countries on one dashboard, with an AI chat that answers questions about the numbers. Installs with one script tag, or one prompt in Lovable or Bolt. Free during the public beta, paid plans will follow.
