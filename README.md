@@ -232,6 +232,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Manychat](https://manychat.com) - Create a Messenger bot to engage your audience. No coding!
 - [rulai](https://www.rul.ai) - AI Chatbot to Deliver Scalable Self Service
 - [Runbear](https://runbear.io) - No-code AI teammate for Slack & Teams; answers from your knowledge bases and takes action across 2,000+ tools via MCP.
+- [Saavos](https://saavos.com) - AI chatbot for your website that answers from your own pages and scrolls visitors to the section with the answer. Type your address to test one before signing up.
 - [Smooch](https://smooch.io) - Instantly deploy your bots wherever users are.
 - [TeleCrow](https://telecrow.com) - No-code builder for Telegram bots: digital product shops with instant delivery, paid channel subscriptions and AI sales assistants, with Telegram Stars, crypto and card payments.
 
