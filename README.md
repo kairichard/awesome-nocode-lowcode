@@ -165,6 +165,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Switchboard](https://useswitchboard.chat) - Bring every agent you use — like Claude, ChatGPT, GrokBot and Muse — to every messaging app — like Telegram, WhatsApp, iMessage and RCS.
 - [Tiller Money](https://www.tillerhq.com) - Your financial life in a spreadsheet, automatically updated each day.
 - [Tray](https://tray.io) - Advanced integration platform for connecting up the tools you use every day.
+- [Tronergy](https://tronergy.io) - TRON energy rental with its own community node for self-hosted n8n (n8n-nodes-tronergy). Workflows can read the live energy price without an API key and rent energy before a USDT payout. Rentals are paid in TRX.
 - [TV-Hub](https://www.tv-hub.org/) - Automate crypto trades from TradingView alerts without code or a server.
 - [Upload-Post](https://www.upload-post.com) - Social media publishing API for posting and scheduling to TikTok, Instagram, YouTube, LinkedIn, X and more, with Zapier, Make and n8n integrations and an MCP server. Free plan available.
 - [Formstack](https://www.webmerge.me/) - Document automation software
@@ -200,6 +201,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Naologic](https://naologic.com) - Productivity apps built by business users and process-driven professionals to simplify and automate complex processes.
 - [Ninox](https://ninoxdb.de) - Create Business Apps for Mac, iPad and iPhone.
 - [Nussknacker](https://nussknacker.io) - A visual tool to define and run real-time decision algorithms.
+- [ProfitSearcher](https://www.profitsearcher.com/en) - Use the break-even calculator to estimate how many subscribers cover a no-code app’s monthly platform fee after variable costs.
 - [Qiayan Shopify Order CSV Summary](https://tools.qiayanai.com/tools/shopify-order-csv-summary/) - Turn Shopify line items into one CSV row per order with totals, refunds and unit counts.
 - [Retainer OS — Starter](https://eliteseo6.gumroad.com/l/ewvwy) - Notion template for solo and small SEO agencies to track client deliverables and retainer work in one board.
 - [School ERP](https://github.com/kinverylong-ai/school_erp) - Open-source (MIT) Frappe 15 / ERPNext low-code metadata app for CBSE and PSEB multi-tenant school workflows.
@@ -497,6 +499,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [TinyTools](https://tinytools-smoky.vercel.app/) - Free single-purpose marketing utilities (no signup, browser-based): OG image generator, SEO meta tag generator, AI robots.txt generator, AI content disclosure generator (EU AI Act compliant), favicon generator, color palette generator, and a domain name generator. Open source.
 - [Autoposting](https://autoposting.ai) - AI social media manager that writes, clips, and schedules posts to X, LinkedIn, Instagram, Threads and YouTube
 - [Tweenery](https://tweenery.com) - AI agent that turns an idea or a post you like into a ready-to-post Instagram carousel or TikTok slideshow, written and designed from one chat message. Free plan available.
+- [Warmr](https://warmr.pt-pro.ch/en/) - Plan and publish posts to Instagram, TikTok, LinkedIn and YouTube Shorts from one calendar, or by chatting with Claude or ChatGPT through its hosted MCP server. AI caption ideas and an Instagram account review included. Free plan available.
 - [traxy](https://traxy.ai) - AI GTM engine for B2B teams for finding B2B leads, ICP prospecting, and LinkedIn and email outbound, with a hosted MCP server for agents.
 - [Wavegrain](https://wavegrain.com) - Makes curated TikTok slideshows and Instagram carousels for your brand on autopilot, then schedules and posts them for you. Includes a hosted MCP server, so AI clients can plan and make posts too.
 - [Zyff](https://www.zyff.app/widget-builder) - No-code website widgets: Google reviews, Instagram feed, WhatsApp chat, FAQ, countdown timers and popups, styled in a live editor and embedded with one snippet. Free plan available.
@@ -610,6 +613,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 - [8B AI Website Builder](https://8b.com/mcp/) - Builds an animated one-page website from a chat in Claude, ChatGPT, Cursor or other AI agents; preview link, edits in plain words, one HTML file.
 - [AEVION DevHub](https://aevion.app/devhub) - AI website builder in the browser: describe a page and get HTML, CSS and JavaScript with a live preview, publish it to a `*.pages.dev` address or download a ZIP. No sign-up to start.
+- [AgencyX](https://agencyx.dev) - Hosted website builder for small businesses and agencies, with templates, a drag-and-drop editor, blog, forms and contacts. Pages can also be edited by chat, from the built-in assistant or from Claude and ChatGPT. Free plan with one editor and 10 pages.
 - [AI BIO](https://aibio.site) - Free personal or business profile, website and link in bio in one page, built and updated by chatting with ChatGPT, Claude, Gemini or Perplexity; you review changes before they are published. Each profile is also served as Markdown, JSON and llms.txt for AI agents. Free plan.
 - [Alpha WeBuilder](https://alpha.webuilder.me) - Free drag-and-drop website builder that also gives you the real downloadable source code of the site you build.
 - [appsmith_](https://www.appsmith.com/) - Frontend as a Service to build internal apps
