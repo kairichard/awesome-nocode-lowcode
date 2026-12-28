@@ -224,6 +224,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Botsify](https://botsify.com) - Create your own automated chatbots online.
 - [Chatamo](https://chatamo.com) - Create intelligent voice and chat bots for marketing, sales and support in minutes.
 - [Chatfuel](https://chatfuel.com) - Create chatbots to engage with your audience on messengers
+- [CodeRocket Core](https://github.com/elreco/coderocket-core) - Build Telegram bots visually or with AI, test conversations locally, sell credits with Telegram Stars and export TypeScript for self-hosting.
 - [Deacon](https://heydeacon.com) - AI support chat for your website that answers from your own pages and docs.
 - [DiscBot](https://discbot.net) - Create a Discord bot without coding by describing it to an AI, with a built-in simulator to test it before going live.
 - [Flow XO](https://flowxo.com) - Create a chatbot with zero coding skills required
