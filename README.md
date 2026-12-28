@@ -671,6 +671,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Sheet2Site](https://sheet2site.com) - Turn your 📗 Google Sheets into 🎨 professional websites
 - [Silex](https://www.silex.me) - Open source visual website builder for static sites. Standard HTML/CSS output, publish to GitLab/FTP/Nextcloud, no platform lock-in (alternative to Webflow).
 - [Squarespace](https://squarespace.com) - All-in-one platform to build a beautiful online presence.
+- [Statpio](https://statpio.com) - Puts a website you already have online: drop a ZIP, a folder or an HTML file, or publish from Claude or ChatGPT. Contact forms, visitor statistics and a password are included. Free plan with one website; own domain on paid plans.
 - [Strikingly](https://www.strikingly.com) - Make a website in minutes
 - [Template QA](https://qa.shashankthigale.com/) - Checks a published Framer site at eight screen widths, from a 320 px phone to a 2560 px monitor, and reports layout, accessibility and SEO problems with a screenshot and the fix for each. Also a free Framer plugin.
 - [Tilda](https://tilda.cc) - Create beautiful websites without any code.
