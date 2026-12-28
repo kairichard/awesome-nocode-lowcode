@@ -481,6 +481,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [FORTVISION](https://fortvision.com/) - Create interactive experiences that lead to higher conversions.
 - [Geordy](https://geordy.ai) - Keeps a clean, current copy of every page on your site for AI tools, lets AI assistants look up a verified site, and shows which AI crawlers fetch the copies and which AI answers link to you. Works on any platform, with a free WordPress plugin. Free plan for one site with up to 5 pages.
 - [GetAppNiche](https://getappniche.com/) - iOS App Store market intelligence for revenue estimates, ASO keywords, competitor ads, reviews, and niche research.
+- [Grades.com](https://www.grades.com/) - Review management for businesses without code: one inbox for Google, Facebook and other reviews, AI reply drafts you approve, review requests by email and text, and copy-paste review widgets for any website. Connects to Zapier, Make and n8n, and to AI assistants through a hosted MCP server. Paid plans with a 14-day free trial.
 - [HeyReagent](https://heyreagent.com) - AI agent that runs your LinkedIn: it answers the inbox in your voice, follows up, and finds who to talk to. Includes a hosted MCP server for your own LinkedIn account: read your inbox, send messages and invitations, search people, and work with posts. Free plan available. Not affiliated with LinkedIn.
 - [Hotjar](https://hotjar.com) - See how your visitors are really using your site.
 - [Hubspot](https://hubspot.com) - A full platform of marketing, sales, customer service, and CRM software.
