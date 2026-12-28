@@ -195,6 +195,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Fliplet](https://fliplet.com) - The smart way to create custom apps
 - [Gatherly](https://gatherly.shop) - E-signature and client intake platform for professional services with document requests, eIDAS-qualified signatures, and automated reminders.
 - [Internal](https://internal.io) - Console-as-a-service, better tools for customer-facing teams
+- [InvoiceVan Handyman Estimate Template](https://invoicevan.com/handyman-estimate-template) - Build an itemized repair estimate on a phone, separating labor, parts and work left out of the price. The first two jobs are free.
 - [Logic Apps](https://azure.microsoft.com/en-us/services/logic-apps/) - Connect your business-critical apps and services with Azure Logic Apps, automating your workflows without writing a single line of code.
 - [Lowdefy](https://lowdefy.com) - An open-source low-code framework to build internal tools, web apps, admin panels, BI dashboards, workflows, and CRUD apps with ease by simply writing YAML.
 - [maverickbuilds.app](https://maverickbuilds.app) - Build planning, analytics and data management apps with multidimensional models, workflows, automations, integrations and dashboards, with an AI developer inside. It also includes an MCP server for Claude and ChatGPT. Free hosted Playground, or self-host the source-available Community Edition with unlimited users.
