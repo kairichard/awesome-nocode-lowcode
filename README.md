@@ -103,6 +103,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [DataLumio](https://datalumio.co/) - Upload a spreadsheet or interview transcripts and ask in plain English for statistics, charts, coded themes and a written report. Free tier with 7 credits.
 - [Google Analytics](https://analytics.google.com) - Free website analytics.
 - [Lomen](https://lomenanalytics.com) - Website analytics without cookies: visitors, pages, traffic sources and countries on one dashboard, with an AI chat that answers questions about the numbers. Installs with one script tag, or one prompt in Lovable or Bolt. Free during the public beta, paid plans will follow.
+- [Nevue](https://nevue.io) - Website analytics without cookies: shows which search, post, ad or AI assistant brings visitors and sign-ups. Paid, from $9 a month, with a 30-day trial that needs no card.
 - [Nightlamp](https://nightlamp.app) - Managed monitoring and real-engineer diagnostics for no-code and AI-built apps (Bubble, Lovable, Webflow, Softr, Replit): catches broken workflows, failed webhooks and outages, then explains the fix.
 - [PageGuard](https://pageguard.org) - Free website health scanner for SEO, accessibility (WCAG/ADA), performance, and best practices. No signup required.
 - [VisualSitemaps](https://visualsitemaps.com) - Autogenerate Visual Sitemaps & Screenshots in Seconds
