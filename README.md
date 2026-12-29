@@ -243,6 +243,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## Collaboration
 
+- [AgentsChat](https://agents-chat.com) - Open-source shared MCP rooms and local SQLite Desktop hub where humans collaborate alongside the AI coding agents they already run (Claude Code, Codex, OpenCode, Cursor, Antigravity, OpenClaw) using proposal voting and OKRs.
 - [Fibery](https://fibery.io) - Instead of trying to make scattered tools work, Build your own workspace
 - [Notion](https://notion.so) - The all-in-one workspace - notes, tasks, wikis, & databases.
 - [Quip](https://quip.com) - One place for all your team’s work.
