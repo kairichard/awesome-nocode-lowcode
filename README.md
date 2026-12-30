@@ -329,7 +329,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Go](https://www.123Go.io) - Low-Code for Enterprise Databases
 - [Hasura](https://hasura.io/) - Get realtime GraphQL APIs instantly
 - [Metabase](https://www.metabase.com/) - Metabase is the easy, open source way for everyone in your company to ask questions and learn from data.
-- [MijaScope](https://github.com/XJOC/mijhar) - Open source self-hosted dashboards over MySQL, MariaDB, PostgreSQL and SQLite; visual question builder on MySQL and MariaDB only, SQL on all four.
+- [MijaScope](https://github.com/XJOC/mijhar) - Turn your database into dashboards your whole team can read. Open source, and light enough for a 1 GB server.
 - [Motor Admin](https://www.getmotoradmin.com/) - Open-source, self-hosted Admin Panel and Business Intelligence software.
 - [PostGraphile](https://www.graphile.org/) - Extensible high-performance automatic GraphQL API for PostgreSQL
 - [ResponseVault](https://ResponseVault.com) - Use a grid-based form builder in your custom app.
