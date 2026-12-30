@@ -659,6 +659,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Deframer](https://deframer.co/) - Converts a published Framer site into a code project (Next.js, Astro, React Router, TanStack Start, Vite, Nuxt or static HTML) you can host anywhere, with a free side-by-side preview.
 - [DreamWidget](https://dreamwidget.com) - No-code logo showcase and video wall widgets for any website: designed in a visual editor per screen size, embedded with one iframe, unlimited views on every plan.
 - [Encer](https://encer.me/en) - No-code interactive link-in-bio page builder for creators with polls, messages, giveaways, live updates, and privacy-aware analytics.
+- [ExportPass](https://getexportpass.com/) - Export published Framer and Webflow sites to clean static HTML, CSS, JavaScript, images, and local fonts ready for Netlify, Cloudflare Pages, GitHub Pages, or any static host. Free homepage preview and compatibility report; $19 one-time per site with 30-day re-exports and no subscription.
 - [Figment.so](https://figment.so/) - Publish Figma designs as websites with a Figma plugin and hosted subdomains.
 - [FileShare Pro](https://file-share-pro.com) - Upload an HTML file made by Claude, ChatGPT or another AI tool and get a shareable https link. Viewers comment on the page without an account, and you can replace the file at the same link. Free plan.
 - [France Nuage Webstudio](https://france-nuage.fr) - Managed Webstudio (open-source visual website builder, alternative to Webflow) hosted in France. Sovereign hosting, GDPR compliant.
