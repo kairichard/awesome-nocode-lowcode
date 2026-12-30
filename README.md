@@ -274,6 +274,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Data and APIs](https://dataandapis.com) - One API key for 134 REST APIs over public and official datasets: sanctions screening, company registries, EU VAT validation, barcode lookup, IP intelligence, public holidays and more. OpenAPI 3.1 spec per API and a remote MCP server for AI agents. Free plan of 500 tokens a month, no card; paid plans from $6.99 a month.
 - [Datacircle](https://datacircle.dev/) - Datacircle lists all the GTM APIs. Buyers compare plans on the sheet. Each plan's page links to the provider's site and API docs.
 - [DataFlowMapper](https://dataflowmapper.com/) - Data migration and conversion for onboarding
+- [DataRoute](https://dataroute.dev/mcp-docs) - Connect n8n to one MCP endpoint to search public Reddit posts and extract Markdown from linked web pages.
 - [EasyMapLeads](https://easymapleads.com/) - Filter Google Maps businesses by city and category and export the results as CSV or JSON.
 - [Etsy Search Scraper (Public Records)](https://apify.com/publicrecords/etsy-search-scraper) - Etsy search results by keyword or category: price, rating, reviews, Bestseller and ad flag. No-code on Apify or MCP. Pay-per-use.
 - [Etsy Shop Daily Sales (Public Records)](https://apify.com/publicrecords/etsy-shop-velocity) - Daily, 7-day and 28-day sales for Etsy shops from each shop's public sales counter. No-code on Apify or MCP. Pay-per-use.
