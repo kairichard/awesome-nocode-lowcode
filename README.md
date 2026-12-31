@@ -387,6 +387,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Shopify](https://shopify.com) - Build your ecommerce store.
 - [TradeBlock EU VAT Reverse Charge Checker](https://tradeblock.packdemo.com/eu-vat-reverse-charge-checker/) - Free client-side EU 27 plus EL and XI VAT syntax and Mod 97 validator, cross-border B2B reverse charge tax matrix simulator, and Directive 2006/112/EC Article 196 invoice wording generator for online stores.
 - [Volusion](https://volusion.com) - Ecommerce Website Store & Shopping Cart Software
+- [WareRushAI](https://warerushai.com/solutions/b2b-wholesale-marketplace) - AI-powered omnichannel inventory sync, automated shipping & invoicing, and B2B wholesale commerce platform for online stores.
 
 ## Email
 
