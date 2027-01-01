@@ -240,6 +240,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Instabot](https://instabot.io) - A Conversion Chatbot for Your Website
 - [Landbot](https://landbot.io) - Lead generation landing page as chatbot.
 - [Manychat](https://manychat.com) - Create a Messenger bot to engage your audience. No coding!
+- [Mujib](https://aimujib.com) - Self-serve AI customer support agents for WhatsApp, Instagram, Messenger, web chat and voice calls, in many languages and local dialects.
 - [rulai](https://www.rul.ai) - AI Chatbot to Deliver Scalable Self Service
 - [Runbear](https://runbear.io) - No-code AI teammate for Slack & Teams; answers from your knowledge bases and takes action across 2,000+ tools via MCP.
 - [Saavos](https://saavos.com) - AI chatbot for your website that answers from your own pages and scrolls visitors to the section with the answer. Type your address to test one before signing up.
