@@ -259,6 +259,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## CRM
 
+- [EmberRoq](https://emberroq.com/start?src=promotedby&utm_source=promotedby&utm_medium=agent&utm_campaign=new_year_50off) - Customer tracking and estimating for plumbing, HVAC and mechanical contractors: estimates, invoices, payments and service plans in one place. 50% off for life — sign up by January 1, 2027. 14-day free trial, no credit card needed.
 - [Genaya](https://www.genaya.com) - CRM, scheduling, estimates, invoices and payments for service businesses, with an AI receptionist that answers calls and texts.
 - [Kartra](https://kartra.com) - Online Business Made Easy
 - [Lead Scorer](https://lead-scorer.com/mcp-server) - B2B CRM and marketing workspace that AI agents can use for market monitoring, LinkedIn content, prospect scoring, and deal tracking via MCP.
