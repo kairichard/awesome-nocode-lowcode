@@ -231,6 +231,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Botsify](https://botsify.com) - Create your own automated chatbots online.
 - [Chatamo](https://chatamo.com) - Create intelligent voice and chat bots for marketing, sales and support in minutes.
 - [Chatfuel](https://chatfuel.com) - Create chatbots to engage with your audience on messengers
+- [ChatPine](https://chatpine.com) - Build a website chatbot from help pages and FAQs. When a visitor asks for a person, a teammate can continue the same conversation in a shared inbox.
 - [CodeRocket Core](https://github.com/elreco/coderocket-core) - Build Telegram bots visually or with AI, test conversations locally, sell credits with Telegram Stars and export TypeScript for self-hosting.
 - [Deacon](https://heydeacon.com) - AI support chat for your website that answers from your own pages and docs.
 - [DiscBot](https://discbot.net) - Create a Discord bot without coding by describing it to an AI, with a built-in simulator to test it before going live.
@@ -425,6 +426,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Formester](https://formester.com) - Form that blends with your brand theme
 - [Formgong](https://formgong.com) - Form backend for any HTML form, plus review pages and an AI help chat. Free plan with 1,000 submissions, no captcha.
 - [Formms](https://form.ms) - AI form builder for iPhone, Android, and the web.
+- [FormPine](https://formpine.com) - Turn a list of questions into a shareable form, collect file uploads without requiring a respondent account, and export replies as CSV.
 - [FormSubmit](https://formsubmit.app) - Hosted form backend for any website, including AI-built sites. Point an HTML form at an endpoint for email notifications, a submissions inbox, spam protection and Google Sheets, Slack or webhook integrations. Free plan with 1 form and 15 submissions a month.
 - [FormVoxo](https://www.formvoxo.com/) - Hosted backend for existing HTML forms, with email notifications and a submissions dashboard. Free tier: one form and 50 submissions a month.
 - [FreelyForm](https://freelyform.com) - Hosted form backend for HTML forms, static sites and custom apps. No form builder: point any form at an endpoint, get stored submissions, email delivery and per-channel records. Free tier: 80 submissions a month.
