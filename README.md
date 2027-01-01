@@ -53,6 +53,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 ## Agentic Apps
 - [Agentivity](https://www.agentivity.io) - Build teams of AI agents and workflows without code: each agent has its own role, information and tools, a manager agent can split the work, and a person can approve before anything goes out. Hosted, or self-hosted with Docker.
+- [aiFetchly](https://www.aifetchly.com) - Open-source, local-first desktop AI agent for business automation; build and run workflows without code. Freemium: Community free, paid plans from USD 5/mo.
 - [Automatio](https://automatio.ai) - AI agent for automation, coding and research: describe a job in plain words and it uses a real browser, writes and runs code, and returns the finished result.
 - [BigPipe](https://bigpipe.agency) - Turns a marketing or growth agency's expertise into a self-running company: an AI builds the website, product, billing, and back office and runs them on autopilot, so you own a compounding business asset instead of billing hours.
 - [King AI](https://usekingai.com) - AI agent that can do anything a human can do from a computer: type the job in one sentence and the finished work comes back. Invite-only beta.
