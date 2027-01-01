@@ -393,6 +393,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Checkout Page](https://checkoutpage.com) - Sell digital products, subscriptions & event tickets through your own Stripe account.
 - [GiftBack](https://joingiftback.com) - Free no-code universal baby, wedding, and birthday registries, 0% platform-fee cash funds, embeddable wedding-fee and diaper-cost calculators, and zero-login group gift exchanges with a hosted Streamable HTTP MCP server.
 - [Gumroad](https://gumroad.com) - Sell anything directly to anyone.
+- [Krei](https://krei.app/) - Build a store for physical products with shipping and local pickup.
 - [Listvane](https://listvane.com/?ref=awesome-nocode-lowcode) - Website checker for online stores: scans a store's public pages for the problems behind Google Merchant Center suspensions and re-scans weekly. Paid, report from $39.
 - [Monto](https://monto.io) - Product Reviews for Webflow (and Foxy).
 - [Plandalf](https://plandalf.com) - Add a branded checkout to a website you already have, with order bumps, upsells and payment plans, paid into your own Stripe account.
