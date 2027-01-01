@@ -235,7 +235,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [ChatPine](https://chatpine.com) - Build a website chatbot from help pages and FAQs. When a visitor asks for a person, a teammate can continue the same conversation in a shared inbox.
 - [CodeRocket Core](https://github.com/elreco/coderocket-core) - Build Telegram bots visually or with AI, test conversations locally, sell credits with Telegram Stars and export TypeScript for self-hosting.
 - [Deacon](https://heydeacon.com) - AI support chat for your website that answers from your own pages and docs.
-- [DiscBot](https://discbot.net) - Create a Discord bot without coding by describing it to an AI, with a built-in simulator to test it before going live.
+- [DiscBot](https://discbot.ai) - Create a Discord bot without coding by describing it to an AI, with a built-in simulator to test it before going live.
 - [Flow XO](https://flowxo.com) - Create a chatbot with zero coding skills required
 - [Hellomatik](https://hellomatik.com) - AI agents that prepare a company's decisions from one blueprint of its data, procedures and formulas, for an approver to accept, amend or reject.
 - [Instabot](https://instabot.io) - A Conversion Chatbot for Your Website
