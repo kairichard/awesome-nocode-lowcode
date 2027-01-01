@@ -443,6 +443,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 - [Jotform](https://jotform.com) - Online Form Builder & Form Creator.
 - [Paperform](https://paperform.co) - Beautiful Forms That Feel Like Yours
 - [QuestionPunk](https://www.questionpunk.com) - Survey builder with AI-moderated voice and chat interviews that ask follow-up questions based on each answer.
+- [Sendocket](https://www.sendocket.com) - Hosted form backend for existing HTML forms. Point a form at one endpoint and submissions land in your inbox and a searchable docket, with no server to run. Free plan with 3 forms and 250 submissions a month per form.
 - [SlashForms](https://slashforms.ai) - Describe what you need in one sentence and get a landing page with its form in your brand, then reminders, stages and a status page for the follow-up. Free plan with unlimited forms and responses.
 - [Typeform](https://www.typeform.com) - Create forms and surveys that people enjoy answering
 - [Tally](https://tally.so) - The simplest way to create forms that works like a doc
