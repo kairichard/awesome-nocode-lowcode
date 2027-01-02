@@ -587,6 +587,7 @@ A curated list of delightful NoCode / LowCode applications and resources. For mo
 
 - [aivd.ai](https://aivd.ai/) - Pay-per-clip multi-model AI video and image studio aggregating Seedance 2.6, Veo 3.1, Kling 4.5, and Wan with no mandatory monthly subscription, plus a free no-login video cost calculator and live per-second pricing benchmark.
 - [CineShot Studio](https://jungal.live/studio/) - Open-source browser screen recorder and product demo editor for Windows, macOS, and Linux with damped spring auto-zoom, local motion-activity zoom scanning for OBS or MP4 clips, 320-bin audio waveforms, and zero-upload WebCodecs H.264 MP4 export. No signup required.
+- [GenPlenty](https://genplenty.com/) - Animate a still image in the browser using a motion prompt and check the credit estimate before rendering
 - [iArt](https://www.iart.ai/) - Create motion graphics from a text prompt, refine them through conversational edits, and export videos for logo animation, kinetic typography and explainers. Free to start.
 - [Imagera](https://imagera.ai) - Browser studio that runs many AI image and video models side by side, plus voice and music; Character IDs keep a face or product the same across shots.
 - [ImgAI](https://imgai.ai/) - Turn a still product photo into a video by describing a camera move in the browser. Supported models accept an optional end frame. Sign in to earn daily credits or buy more.
